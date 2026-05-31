@@ -1,0 +1,36 @@
+@import "@inkress/apps-core/styles.css";
+
+/* Merchant Ledger — activity ledger, trend, statements. */
+
+.ml-toolbar { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+.ml-seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 9px; overflow: hidden; }
+.ml-seg-btn { padding: 7px 14px; background: var(--surface); border: 0; cursor: pointer; font-size: 0.82rem; color: var(--ink-soft); }
+.ml-seg-btn + .ml-seg-btn { border-left: 1px solid var(--line); }
+.ml-seg-btn.on { background: var(--accent-wash); color: var(--accent); font-weight: 600; }
+.ml-cur { min-width: 86px; }
+
+.ml-field { display: flex; flex-direction: column; gap: 5px; }
+.ml-form { display: flex; flex-direction: column; gap: 12px; }
+.ml-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ml-check { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; color: var(--ink-soft); }
+.ml-check input { width: auto; height: auto; }
+.ml-toggle { font-size: 0.9rem; color: var(--ink); font-weight: 500; }
+.ml-hint { font-size: 0.78rem; margin: 0; }
+.ml-note { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.ml-row-actions { display: flex; gap: 6px; justify-content: flex-end; align-items: center; flex-wrap: wrap; }
+
+.ml-credit { color: var(--ok); font-variant-numeric: tabular-nums; }
+.ml-debit { color: var(--bad); font-variant-numeric: tabular-nums; }
+
+/* trend chart */
+.ml-chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; padding: 8px 2px 0; }
+.ml-bar-col { flex: 1; min-width: 6px; height: 100%; display: flex; align-items: flex-end; }
+.ml-bars { display: flex; gap: 2px; align-items: flex-end; width: 100%; height: 100%; }
+.ml-bar { flex: 1; border-radius: 3px 3px 0 0; min-height: 2px; transition: height 0.3s; }
+.ml-bar-sales { background: var(--accent); }
+.ml-bar-payout { background: oklch(0.72 0.13 55); }
+.ml-legend { display: flex; gap: 16px; font-size: 0.76rem; margin-top: 8px; }
+.ml-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.ml-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+.ml-dot-sales { background: var(--accent); }
+.ml-dot-payout { background: oklch(0.72 0.13 55); }
