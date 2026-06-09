@@ -24,4 +24,5 @@ COPY apps/merchant-ledger/server.js ./apps/merchant-ledger/server.js
 EXPOSE 3000
 ENV PORT=3000 HOST=0.0.0.0
 WORKDIR /app/apps/merchant-ledger
-CMD ["node", "server.js"]
+# preload OpenTelemetry at runtime only (env-configured: OTEL_* vars).
+CMD ["node", "--import", "@opentelemetry/auto-instrumentations-node/register", "server.js"]
